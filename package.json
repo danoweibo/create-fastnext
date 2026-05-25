@@ -1,0 +1,46 @@
+{
+  "name": "@danoweibo/create-fastnext",
+  "version": "1.0.0",
+  "description": "Scaffold a production-ready turborepo with BetterAuth, Drizzle, Postgres, Next.js, React Native (Expo) and Fastify",
+  "type": "module",
+  "bin": {
+    "create-fastnext": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "template"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "turborepo",
+    "nextjs",
+    "fastify",
+    "better-auth",
+    "drizzle",
+    "postgres",
+    "expo",
+    "react-native",
+    "boilerplate",
+    "scaffold",
+    "starter",
+    "template",
+    "monorepo"
+  ],
+  "author": "Daniel Oweibo",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danoweibo/create-fastnext.git"
+  }
+}

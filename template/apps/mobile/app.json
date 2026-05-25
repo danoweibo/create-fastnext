@@ -1,0 +1,17 @@
+{
+	"expo": {
+		"scheme": "{{APP_NAME_LOWER}}",
+		"userInterfaceStyle": "automatic",
+		"orientation": "default",
+		"web": {
+			"bundler": "metro"
+		},
+		"name": "{{APP_NAME_LOWER}}",
+		"slug": "{{APP_NAME_LOWER}}",
+		"plugins": ["expo-font"],
+		"experiments": {
+			"typedRoutes": true,
+			"reactCompiler": true
+		}
+	}
+}

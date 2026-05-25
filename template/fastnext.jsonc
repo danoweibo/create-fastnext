@@ -1,0 +1,20 @@
+// FastNext
+//
+// Website: https://fastnext.dvnlcorp.com/
+// Sponsor: https://github.com/sponsors/danoweibo
+//
+{
+  "version": "0.1.0",
+  "reproducibleCommand": "pnpm create-fastnext",
+  "database": "postgres",
+  "orm": "drizzle",
+  "backend": "fastify",
+  "runtime": "node",
+  "frontend": ["next", "native-uniwind", "react"],
+  "addons": ["biome", "pwa", "turborepo", "vite"],
+  "auth": "better-auth",
+  "packageManager": "pnpm",
+  "dbSetup": "supabase",
+  "webDeploy": "vercel",
+  "serverDeploy": "render"
+}

@@ -1,0 +1,35 @@
+{
+	"name": "web",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"dev": "next dev --port 5000",
+		"build": "next build",
+		"start": "next start"
+	},
+	"dependencies": {
+		"@better-fetch/fetch": "^1.1.21",
+		"@tanstack/react-form": "catalog:",
+		"@{{APP_NAME_LOWER}}/env": "workspace:*",
+		"@{{APP_NAME_LOWER}}/ui": "workspace:*",
+		"@{{APP_NAME_LOWER}}/auth": "workspace:*",
+		"babel-plugin-react-compiler": "^1.0.0",
+		"better-auth": "catalog:",
+		"dotenv": "catalog:",
+		"lucide-react": "catalog:",
+		"next": "16.2.6",
+		"next-themes": "catalog:",
+		"react": "19.2.6",
+		"react-dom": "19.2.6",
+		"zod": "catalog:"
+	},
+	"devDependencies": {
+		"@tailwindcss/postcss": "^4.3.0",
+		"@{{APP_NAME_LOWER}}/config": "workspace:*",
+		"@types/node": "^22",
+		"@types/react": "^19.2.15",
+		"@types/react-dom": "catalog:",
+		"tailwindcss": "^4.3.0",
+		"typescript": "^6"
+	}
+}

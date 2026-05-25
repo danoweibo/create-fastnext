@@ -1,0 +1,25 @@
+{
+	"name": "@{{APP_NAME_LOWER}}/auth",
+	"type": "module",
+	"exports": {
+		".": {
+			"default": "./src/index.ts"
+		},
+		"./*": {
+			"default": "./src/*.ts"
+		}
+	},
+	"scripts": {},
+	"dependencies": {
+		"@better-auth/expo": "catalog:",
+		"@{{APP_NAME_LOWER}}/db": "workspace:*",
+		"@{{APP_NAME_LOWER}}/env": "workspace:*",
+		"better-auth": "catalog:",
+		"dotenv": "catalog:",
+		"zod": "catalog:"
+	},
+	"devDependencies": {
+		"@{{APP_NAME_LOWER}}/config": "workspace:*",
+		"typescript": "^6"
+	}
+}

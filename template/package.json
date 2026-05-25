@@ -1,0 +1,43 @@
+{
+	"name": "{{APP_NAME_LOWER}}",
+	"private": true,
+	"workspaces": [
+		"apps/*",
+		"packages/*"
+	],
+	"type": "module",
+	"scripts": {
+		"dev": "turbo dev",
+		"build": "turbo build",
+		"check-types": "turbo check-types",
+		"check": "biome check --write .",
+		"lint:fix": "biome check --write --unsafe .",
+
+		"dev:admin": "turbo run dev --filter=server --filter=admin",
+		"dev:core": "turbo run dev --filter=server --filter=core",
+		"dev:ticket": "turbo run dev --filter=server --filter=ticket",
+		"dev:admin+core": "turbo run dev --filter=server --filter=admin --filter=core",
+		"dev:core+ticket": "turbo run dev --filter=server --filter=core --filter=ticket",
+		"dev:mobile": "turbo run dev --filter=server --filter=mobile",
+		"dev:api": "turbo run dev --filter=server",
+		"dev:app": "turbo run dev --filter=mobile",
+
+		"db:push": "turbo -F @{{APP_NAME_LOWER}}/db db:push",
+		"db:studio": "turbo -F @{{APP_NAME_LOWER}}/db db:studio",
+		"db:generate": "turbo -F @{{APP_NAME_LOWER}}/db db:generate",
+		"db:migrate": "turbo -F @{{APP_NAME_LOWER}}/db db:migrate"
+	},
+	"dependencies": {
+		"@{{APP_NAME_LOWER}}/env": "workspace:*",
+		"dotenv": "catalog:",
+		"zod": "catalog:"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.4.15",
+		"@{{APP_NAME_LOWER}}/config": "workspace:*",
+		"@types/node": "^22.19.0",
+		"turbo": "^2.9.14",
+		"typescript": "^6"
+	},
+	"packageManager": "pnpm@11.1.2"
+}

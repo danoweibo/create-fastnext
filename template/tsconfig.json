@@ -1,0 +1,3 @@
+{
+	"extends": "@{{APP_NAME_LOWER}}/config/tsconfig.base.json"
+}
