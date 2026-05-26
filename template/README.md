@@ -3,9 +3,9 @@
 A CLI tool to scaffold a production-ready full-stack turborepo monorepo with authentication, database, and multi-platform support — all wired up and ready to go.
 
 ```bash
-npx create-fastnext my-app
+npx @danoweibo/create-fastnext my-app
 # or
-pnpm create fastnext my-app
+pnpm dlx @danoweibo/create-fastnext my-app
 ```
 
 ---
